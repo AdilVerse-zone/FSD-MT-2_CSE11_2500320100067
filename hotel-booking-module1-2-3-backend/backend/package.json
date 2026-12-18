@@ -1,7 +1,7 @@
 {
   "name": "hotel-booking-api",
   "version": "1.0.0",
-  "description": "Hotel Room Booking Management System - Module 1 (Room Management REST API)",
+  "description": "Hotel Room Booking Management System - Modules 1, 2 & 3 REST API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
